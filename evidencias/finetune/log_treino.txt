@@ -1,0 +1,60 @@
+inicio=2026-12-15T22:35:23
+modelo=adalbertojunior/distilbert-portuguese-cased
+epocas=12
+taxa_aprendizado=5e-05
+batch_size=8
+max_length=64
+otimizador=AdamW
+weight_decay=0.01
+semente=42
+dispositivo=cpu
+treino=72 validacao=17 teste=23
+contagem_treino={"agendamento": 10, "cancelamento": 11, "convenio": 10, "fora_de_escopo": 10, "preparo": 10, "procedimentos": 11, "valores": 10}
+contagem_validacao={"agendamento": 3, "cancelamento": 2, "convenio": 3, "fora_de_escopo": 2, "preparo": 3, "procedimentos": 2, "valores": 2}
+contagem_teste={"agendamento": 3, "cancelamento": 3, "convenio": 3, "fora_de_escopo": 4, "preparo": 3, "procedimentos": 3, "valores": 4}
+baseline_segundos=0.0
+baseline_relatorio=
+                precision    recall  f1-score   support
+
+   agendamento     0.5000    0.6667    0.5714         3
+      convenio     0.3333    0.3333    0.3333         3
+       preparo     0.5000    0.3333    0.4000         3
+  cancelamento     0.5000    0.3333    0.4000         3
+       valores     0.7500    0.7500    0.7500         4
+ procedimentos     0.1429    0.3333    0.2000         3
+fora_de_escopo     1.0000    0.2500    0.4000         4
+
+      accuracy                         0.4348        23
+     macro avg     0.5323    0.4286    0.4364        23
+  weighted avg     0.5621    0.4348    0.4484        23
+
+Época 1/12 perda=1.9470 acuracia_val=0.2941 f1_macro_val=0.2171 tempo_s=6.6
+Época 2/12 perda=1.8325 acuracia_val=0.3529 f1_macro_val=0.2737 tempo_s=6.7
+Época 3/12 perda=1.5827 acuracia_val=0.5882 f1_macro_val=0.5905 tempo_s=6.5
+Época 4/12 perda=0.9577 acuracia_val=0.7059 f1_macro_val=0.6452 tempo_s=6.6
+Época 5/12 perda=0.4055 acuracia_val=0.6471 f1_macro_val=0.6272 tempo_s=6.4
+Época 6/12 perda=0.2439 acuracia_val=0.7647 f1_macro_val=0.7558 tempo_s=6.2
+Época 7/12 perda=0.1034 acuracia_val=0.7059 f1_macro_val=0.6469 tempo_s=6.3
+Época 8/12 perda=0.0580 acuracia_val=0.7647 f1_macro_val=0.7626 tempo_s=6.2
+Época 9/12 perda=0.0270 acuracia_val=0.7647 f1_macro_val=0.7626 tempo_s=6.9
+Época 10/12 perda=0.0280 acuracia_val=0.7647 f1_macro_val=0.7626 tempo_s=7.2
+Época 11/12 perda=0.0155 acuracia_val=0.7647 f1_macro_val=0.7626 tempo_s=6.6
+Época 12/12 perda=0.0201 acuracia_val=0.7647 f1_macro_val=0.7626 tempo_s=6.4
+epoca_selecionada=8 f1_macro_validacao=0.7626
+finetune_segundos=84.1
+finetune_relatorio=
+                precision    recall  f1-score   support
+
+   agendamento     1.0000    0.6667    0.8000         3
+      convenio     1.0000    0.6667    0.8000         3
+       preparo     1.0000    1.0000    1.0000         3
+  cancelamento     1.0000    0.6667    0.8000         3
+       valores     0.7500    0.7500    0.7500         4
+ procedimentos     0.6000    1.0000    0.7500         3
+fora_de_escopo     0.8000    1.0000    0.8889         4
+
+      accuracy                         0.8261        23
+     macro avg     0.8786    0.8214    0.8270        23
+  weighted avg     0.8696    0.8261    0.8263        23
+
+fim=2026-12-15T22:36:48

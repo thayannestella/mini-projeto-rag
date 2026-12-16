@@ -1,0 +1,113 @@
+texto,intencao
+Quero marcar uma avaliação para esta semana,agendamento
+Tem horário na sexta de manhã para uma limpeza?,agendamento
+Gostaria de agendar a primeira consulta do meu filho,agendamento
+Consigo um encaixe ainda hoje por causa de uma dor de dente?,agendamento
+Qual telefone eu uso para marcar atendimento?,agendamento
+Dá para agendar pelo WhatsApp da clínica?,agendamento
+Vocês atendem no sábado? Quero reservar um horário,agendamento
+Tem vaga de avaliação no período da tarde?,agendamento
+Quero marcar um retorno que o dentista pediu,agendamento
+A recepção confirma horário novo durante o almoço?,agendamento
+Quero agendar clareamento de consultório para o mês que vem,agendamento
+Como faço para marcar uma profilaxia?,agendamento
+Tem atendimento de urgência hoje até o fim da tarde?,agendamento
+Gostaria de marcar canal para a semana que vem,agendamento
+Posso agendar extração simples para terça-feira?,agendamento
+A clínica abre na véspera de feriado? Quero tentar marcar,agendamento
+Vocês aceitam o convênio Odontoprev?,convenio
+Meu plano é Amil Dental. A avaliação tem coparticipação?,convenio
+O Bradesco Dental cobre canal ou precisa de autorização?,convenio
+Clareamento entra no SulAmérica Odonto?,convenio
+A Unimed é aceita nessa unidade?,convenio
+Quais convênios a clínica atende?,convenio
+Preciso levar a carteirinha do plano?,convenio
+Meu convênio é Hapvida. Posso usar aí?,convenio
+Porto Seguro Saúde serve para dentista com vocês?,convenio
+Se o plano negar o procedimento eu posso pagar particular?,convenio
+A clínica consulta a carência do convênio?,convenio
+Criança atendida pelo plano precisa ir com responsável?,convenio
+O Odontoprev pleno cobre restauração simples?,convenio
+Quais documentos levo além da carteirinha?,convenio
+O SulAmérica pede documento com foto?,convenio
+Dá para misturar convênio e desconto particular no mesmo procedimento?,convenio
+Preciso ficar em jejum para a avaliação inicial?,preparo
+Posso tomar café antes do clareamento?,preparo
+O que eu faço depois de extrair um dente?,preparo
+Posso usar canudo no dia da extração?,preparo
+Gestante pode fazer clareamento de consultório?,preparo
+Quanto tempo dura a sessão de canal?,preparo
+Preciso comer antes do tratamento de canal?,preparo
+Criança na primeira consulta precisa levar caderneta de vacinação?,preparo
+Posso dirigir depois da anestesia do canal?,preparo
+O que devo evitar comer nas 48 horas antes de clarear?,preparo
+Sangrou um pouco depois da extração. Isso é esperado nas primeiras horas?,preparo
+Levo exames antigos e a lista de remédios na avaliação?,preparo
+Preciso escovar os dentes antes de sair para a limpeza?,preparo
+Estou com a gengiva ferida. Posso clarear mesmo assim?,preparo
+Depois do canal já posso morder do lado tratado?,preparo
+Aplico gelo por quanto tempo depois da extração?,preparo
+Preciso desmarcar minha consulta de amanhã,cancelamento
+Qual é a taxa se eu cancelar no mesmo dia?,cancelamento
+Não vou conseguir ir e ainda não avisei. Isso conta como falta?,cancelamento
+Com quantas horas de antecedência eu desmarco sem custo?,cancelamento
+Já remarquei duas vezes. A terceira pode ser só uma troca de horário?,cancelamento
+Atrasei vinte minutos. Perco a consulta?,cancelamento
+Paguei o sinal e cancelei com dois dias de antecedência. Recebo o valor de volta?,cancelamento
+O reembolso do sinal sai em dinheiro?,cancelamento
+A terceira falta no convênio em noventa dias traz alguma restrição?,cancelamento
+Quero cancelar o horário das quinze horas,cancelamento
+Se eu avisar com vinte e quatro horas pago os quarenta reais?,cancelamento
+Não compareci e não avisei a recepção. O que acontece?,cancelamento
+Quero remarcar a avaliação para sexta-feira,cancelamento
+Faltas repetidas suspendem o agendamento online?,cancelamento
+Cheguei dez minutos atrasado. Ainda sou atendido?,cancelamento
+Cancelei de manhã a consulta da tarde. Tem multa?,cancelamento
+Quanto custa a avaliação inicial?,valores
+Qual o valor da profilaxia adulta?,valores
+Limpeza de criança até doze anos tem preço diferente?,valores
+Quanto fica uma restauração em resina de uma face?,valores
+Qual o preço do canal de dente anterior?,valores
+Quanto custa uma extração simples no particular?,valores
+Qual o valor de uma sessão de clareamento de consultório?,valores
+A radiografia periapical é cobrada à parte?,valores
+Vocês parcelam no cartão de crédito?,valores
+A clínica aceita PIX?,valores
+O orçamento impresso vale por quantos dias?,valores
+Os oitenta reais da avaliação são abatidos se eu começar o tratamento?,valores
+Quanto custa cada sessão de raspagem?,valores
+Canal de pré-molar está em qual valor?,valores
+Tem como pagar no boleto?,valores
+A partir de qual valor o crédito parcela em três vezes sem juros?,valores
+Vocês fazem implante dentário?,procedimentos
+A clínica coloca aparelho ortodôntico fixo?,procedimentos
+Fazem extração de siso incluso?,procedimentos
+Vocês tratam canal de molar nesta unidade?,procedimentos
+Quero saber se fazem limpeza com aplicação de flúor,procedimentos
+O clareamento é só no consultório ou também em casa?,procedimentos
+Vocês atendem harmonização facial?,procedimentos
+Fazem cirurgia ortognática?,procedimentos
+Dá para fazer extração simples aí?,procedimentos
+A unidade encaminha paciente para ortodontia?,procedimentos
+Vocês fazem raspagem periodontal?,procedimentos
+Atendem urgência de dor no mesmo dia?,procedimentos
+A urgência já termina o tratamento completo no mesmo dia?,procedimentos
+Vocês fazem prótese protocolo?,procedimentos
+Quais procedimentos a clínica realiza?,procedimentos
+A clínica faz atendimento odontológico veterinário?,procedimentos
+Qual é o cardápio de sobremesas do restaurante ao lado?,fora_de_escopo
+Vocês vendem ração para cachorro?,fora_de_escopo
+Como faço para declarar o imposto de renda?,fora_de_escopo
+Qual é a capital da França?,fora_de_escopo
+Me indica um advogado trabalhista?,fora_de_escopo
+A clínica conserta celular com a tela quebrada?,fora_de_escopo
+Quero comprar um carro usado,fora_de_escopo
+Qual foi o resultado do jogo de ontem?,fora_de_escopo
+Vocês fazem entrega de pizza?,fora_de_escopo
+Tem vaga de emprego para programador?,fora_de_escopo
+Como troco a senha do wifi de casa?,fora_de_escopo
+Quero uma receita de bolo de cenoura,fora_de_escopo
+Vocês fazem cirurgia de catarata?,fora_de_escopo
+Dá para marcar exame de sangue aí?,fora_de_escopo
+Quero consulta com cardiologista,fora_de_escopo
+Qual a previsão do tempo para amanhã?,fora_de_escopo

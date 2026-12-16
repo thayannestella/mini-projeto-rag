@@ -1,0 +1,23 @@
+{
+  "modelo_embedding": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "estrategia_chunk": "paragrafo com teto de caracteres e sobreposicao alinhada a palavra",
+  "tamanho_chunk_caracteres": 450,
+  "sobreposicao_caracteres": 80,
+  "top_k": 5,
+  "limiar_similaridade": 0.4,
+  "limiar_similaridade_alta": 0.65,
+  "min_termos_apoio": 2,
+  "espaco": "cosseno",
+  "documentos": 6,
+  "trechos": 38,
+  "similaridade_trecho_identico": 1.0,
+  "arquivos": [
+    "01_horarios_atendimento.txt",
+    "02_convenios_aceitos.txt",
+    "03_procedimentos_realizados.txt",
+    "04_politica_cancelamento.txt",
+    "05_preparo_procedimentos.txt",
+    "06_valores_referencia.txt"
+  ],
+  "tamanho_medio_trecho": 201.3
+}

@@ -1,0 +1,229 @@
+{
+  "modelo_classificador": "adalbertojunior/distilbert-portuguese-cased",
+  "modelo_embedding": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "saidas": [
+    {
+      "mensagem": "Oi, queria marcar uma limpeza para sexta de manhã. Vocês atendem nesse horário?",
+      "intencao": "agendamento",
+      "confianca": 0.9786,
+      "encontrou": true,
+      "geracao": "extrativa",
+      "resposta": "Resposta fundamentada somente nos trechos recuperados da base interna da clínica:\n- Segundo 01_horarios_atendimento.txt (trecho 2, similaridade 0.42): \"A Clínica Odontológica Sorriso Norte funciona de segunda a sexta-feira, das 8h às 18h.\"\n- Segundo 01_horarios_atendimento.txt (trecho 2, similaridade 0.42): \"Nesse intervalo a recepção continua atendendo ligações, mas a confirmação presencial de um horário novo só ocorre depois das 13h.\"",
+      "fontes": [
+        {
+          "arquivo": "01_horarios_atendimento.txt",
+          "trecho": 2,
+          "similaridade": 0.4177,
+          "citacao": "A Clínica Odontológica Sorriso Norte funciona de segunda a sexta-feira, das 8h às 18h."
+        },
+        {
+          "arquivo": "01_horarios_atendimento.txt",
+          "trecho": 2,
+          "similaridade": 0.4177,
+          "citacao": "Nesse intervalo a recepção continua atendendo ligações, mas a confirmação presencial de um horário novo só ocorre depois das 13h."
+        }
+      ],
+      "trechos_recuperados": [
+        {
+          "arquivo": "01_horarios_atendimento.txt",
+          "trecho": 3,
+          "texto": "Aos sábados o atendimento é das 8h às 12h e fica restrito a consultas já agendadas e a urgências de dor. Não há expediente aos domingos nem em feriados nacionais. Na véspera de feriado a clínica encerra o atendimento às 16h.",
+          "distancia": 0.5461,
+          "similaridade": 0.4539
+        },
+        {
+          "arquivo": "04_politica_cancelamento.txt",
+          "trecho": 2,
+          "texto": "Desmarcar com pelo menos 24 horas de antecedência não gera custo e devolve a vaga para a agenda. Desmarcar no mesmo dia, no atendimento particular, gera taxa de reserva de R$ 40, cobrada no próximo agendamento particular. Avisar de manhã que não irá à consulta da tarde é cancelamento no mesmo dia e segue essa taxa.",
+          "distancia": 0.5608,
+          "similaridade": 0.4392
+        },
+        {
+          "arquivo": "05_preparo_procedimentos.txt",
+          "trecho": 5,
+          "texto": "Na extração simples, a orientação é fazer uma refeição leve cerca de 2 horas antes e não vir em jejum. No primeiro dia não se deve bochechar com força. Canudo fica proibido por 24 horas. Gelo é aplicado por 10 minutos do lado de fora da face, com pausa em seguida. A alimentação do dia é fria e macia. Sangramento leve nas primeiras 4 horas é esperado.",
+          "distancia": 0.5665,
+          "similaridade": 0.4335
+        },
+        {
+          "arquivo": "01_horarios_atendimento.txt",
+          "trecho": 2,
+          "texto": "A Clínica Odontológica Sorriso Norte funciona de segunda a sexta-feira, das 8h às 18h. A equipe administrativa faz intervalo de almoço entre 12h e 13h. Nesse intervalo a recepção continua atendendo ligações, mas a confirmação presencial de um horário novo só ocorre depois das 13h.",
+          "distancia": 0.5823,
+          "similaridade": 0.4177
+        },
+        {
+          "arquivo": "04_politica_cancelamento.txt",
+          "trecho": 5,
+          "texto": "Atraso superior a 15 minutos cancela a consulta do dia e conta como falta. Atraso de até 15 minutos, por exemplo 10 minutos, ainda permite o atendimento, desde que o dentista não tenha chamado o próximo paciente.",
+          "distancia": 0.6153,
+          "similaridade": 0.3847
+        }
+      ]
+    },
+    {
+      "mensagem": "Meu convênio é Amil Dental. A avaliação tem coparticipação?",
+      "intencao": "convenio",
+      "confianca": 0.9853,
+      "encontrou": true,
+      "geracao": "extrativa",
+      "resposta": "Resposta fundamentada somente nos trechos recuperados da base interna da clínica:\n- Segundo 02_convenios_aceitos.txt (trecho 4, similaridade 0.67): \"No Amil Dental a avaliação e a limpeza podem ser realizadas na unidade.\"\n- Segundo 02_convenios_aceitos.txt (trecho 4, similaridade 0.67): \"A avaliação tem coparticipação de R$ 30, paga no dia, direto na recepção.\"\n- Segundo 02_convenios_aceitos.txt (trecho 2, similaridade 0.64): \"Quem não tem convênio é atendido como particular, pela tabela de referência da clínica.\"",
+      "fontes": [
+        {
+          "arquivo": "02_convenios_aceitos.txt",
+          "trecho": 4,
+          "similaridade": 0.6671,
+          "citacao": "No Amil Dental a avaliação e a limpeza podem ser realizadas na unidade."
+        },
+        {
+          "arquivo": "02_convenios_aceitos.txt",
+          "trecho": 4,
+          "similaridade": 0.6671,
+          "citacao": "A avaliação tem coparticipação de R$ 30, paga no dia, direto na recepção."
+        },
+        {
+          "arquivo": "02_convenios_aceitos.txt",
+          "trecho": 2,
+          "similaridade": 0.6388,
+          "citacao": "Quem não tem convênio é atendido como particular, pela tabela de referência da clínica."
+        }
+      ],
+      "trechos_recuperados": [
+        {
+          "arquivo": "02_convenios_aceitos.txt",
+          "trecho": 4,
+          "texto": "No Amil Dental a avaliação e a limpeza podem ser realizadas na unidade. A avaliação tem coparticipação de R$ 30, paga no dia, direto na recepção.",
+          "distancia": 0.3329,
+          "similaridade": 0.6671
+        },
+        {
+          "arquivo": "03_procedimentos_realizados.txt",
+          "trecho": 2,
+          "texto": "A unidade realiza avaliação clínica com plano de tratamento, profilaxia com aplicação de flúor, restauração em resina, tratamento de canal em dente anterior e em pré-molar, extração simples, raspagem periodontal por sessão, clareamento feito somente no consultório e orientação de higiene bucal.",
+          "distancia": 0.3502,
+          "similaridade": 0.6498
+        },
+        {
+          "arquivo": "02_convenios_aceitos.txt",
+          "trecho": 2,
+          "texto": "A unidade atende os convênios Odontoprev, Amil Dental, SulAmérica Odonto e Bradesco Dental. Quem não tem convênio é atendido como particular, pela tabela de referência da clínica.",
+          "distancia": 0.3612,
+          "similaridade": 0.6388
+        },
+        {
+          "arquivo": "02_convenios_aceitos.txt",
+          "trecho": 6,
+          "texto": "No Bradesco Dental a prevenção é atendida em rede livre. Tratamento de canal exige autorização prévia do convênio, pedida com 3 dias úteis de antecedência. Sem a autorização, o canal não é iniciado pelo plano.",
+          "distancia": 0.414,
+          "similaridade": 0.586
+        },
+        {
+          "arquivo": "06_valores_referencia.txt",
+          "trecho": 4,
+          "texto": "Profilaxia adulta: R$ 180. Profilaxia infantil, até 12 anos: R$ 140. Restauração em resina de uma face: R$ 220. Canal de dente anterior: R$ 650. Canal de pré-molar: R$ 780. Extração simples: R$ 250. Raspagem periodontal: a boca é dividida em 2 sessões, a R$ 200 cada sessão. Clareamento de consultório, uma sessão: R$ 450. Radiografia periapical: R$ 40, cobrada à parte quando o dentista solicita.",
+          "distancia": 0.4515,
+          "similaridade": 0.5485
+        }
+      ]
+    },
+    {
+      "mensagem": "Quanto custa a extração simples no particular?",
+      "intencao": "valores",
+      "confianca": 0.9881,
+      "encontrou": true,
+      "geracao": "extrativa",
+      "resposta": "Resposta fundamentada somente nos trechos recuperados da base interna da clínica:\n- Segundo 06_valores_referencia.txt (trecho 4, similaridade 0.45): \"Extração simples: R$ 250.\"",
+      "fontes": [
+        {
+          "arquivo": "06_valores_referencia.txt",
+          "trecho": 4,
+          "similaridade": 0.4549,
+          "citacao": "Extração simples: R$ 250."
+        }
+      ],
+      "trechos_recuperados": [
+        {
+          "arquivo": "06_valores_referencia.txt",
+          "trecho": 4,
+          "texto": "Profilaxia adulta: R$ 180. Profilaxia infantil, até 12 anos: R$ 140. Restauração em resina de uma face: R$ 220. Canal de dente anterior: R$ 650. Canal de pré-molar: R$ 780. Extração simples: R$ 250. Raspagem periodontal: a boca é dividida em 2 sessões, a R$ 200 cada sessão. Clareamento de consultório, uma sessão: R$ 450. Radiografia periapical: R$ 40, cobrada à parte quando o dentista solicita.",
+          "distancia": 0.5451,
+          "similaridade": 0.4549
+        },
+        {
+          "arquivo": "02_convenios_aceitos.txt",
+          "trecho": 4,
+          "texto": "No Amil Dental a avaliação e a limpeza podem ser realizadas na unidade. A avaliação tem coparticipação de R$ 30, paga no dia, direto na recepção.",
+          "distancia": 0.5553,
+          "similaridade": 0.4447
+        },
+        {
+          "arquivo": "06_valores_referencia.txt",
+          "trecho": 3,
+          "texto": "Avaliação inicial: R$ 80. Esse valor é abatido se o paciente iniciar o tratamento em até 30 dias. O sinal para reservar a avaliação é de R$ 50, pago no agendamento e descontado no dia da consulta.",
+          "distancia": 0.5762,
+          "similaridade": 0.4238
+        },
+        {
+          "arquivo": "03_procedimentos_realizados.txt",
+          "trecho": 3,
+          "texto": "Canal de molar não é feito nesta unidade: o paciente é encaminhado. Extração de siso incluso também não é realizada aqui; a clínica faz apenas extração simples. Não há clareamento domiciliar com moldeira.",
+          "distancia": 0.6071,
+          "similaridade": 0.3929
+        },
+        {
+          "arquivo": "06_valores_referencia.txt",
+          "trecho": 5,
+          "texto": "Formas de pagamento do particular: dinheiro, PIX, cartão de débito e cartão de crédito. O crédito parcela em até 3 vezes sem juros somente quando o orçamento passa de R$ 400. Não há pagamento em boleto.",
+          "distancia": 0.7228,
+          "similaridade": 0.2772
+        }
+      ]
+    },
+    {
+      "mensagem": "Qual é o cardápio de sobremesas do restaurante ao lado?",
+      "intencao": "fora_de_escopo",
+      "confianca": 0.9843,
+      "encontrou": false,
+      "geracao": "recusa_por_limiar",
+      "resposta": "A mensagem foi classificada como fora de escopo do atendimento odontológico (horários, convênios, preparo, cancelamento, valores e procedimentos).\nNão encontrei essa informação na base interna da clínica. Os trechos recuperados não reuniram similaridade e termos em comum suficientes para sustentar uma resposta.",
+      "fontes": [],
+      "trechos_recuperados": [
+        {
+          "arquivo": "01_horarios_atendimento.txt",
+          "trecho": 2,
+          "texto": "A Clínica Odontológica Sorriso Norte funciona de segunda a sexta-feira, das 8h às 18h. A equipe administrativa faz intervalo de almoço entre 12h e 13h. Nesse intervalo a recepção continua atendendo ligações, mas a confirmação presencial de um horário novo só ocorre depois das 13h.",
+          "distancia": 0.6463,
+          "similaridade": 0.3537
+        },
+        {
+          "arquivo": "05_preparo_procedimentos.txt",
+          "trecho": 5,
+          "texto": "Na extração simples, a orientação é fazer uma refeição leve cerca de 2 horas antes e não vir em jejum. No primeiro dia não se deve bochechar com força. Canudo fica proibido por 24 horas. Gelo é aplicado por 10 minutos do lado de fora da face, com pausa em seguida. A alimentação do dia é fria e macia. Sangramento leve nas primeiras 4 horas é esperado.",
+          "distancia": 0.6906,
+          "similaridade": 0.3094
+        },
+        {
+          "arquivo": "02_convenios_aceitos.txt",
+          "trecho": 1,
+          "texto": "Convênios aceitos na Clínica Odontológica Sorriso Norte",
+          "distancia": 0.7534,
+          "similaridade": 0.2466
+        },
+        {
+          "arquivo": "05_preparo_procedimentos.txt",
+          "trecho": 4,
+          "texto": "No clareamento de consultório, café, chá, vinho, açaí e molho de tomate ficam suspensos nas 48 horas anteriores e nas 48 horas seguintes. O paciente informa se sente sensibilidade. O clareamento não é feito quando há ferida na gengiva. Gestante não realiza clareamento nesta clínica.",
+          "distancia": 0.7742,
+          "similaridade": 0.2258
+        },
+        {
+          "arquivo": "03_procedimentos_realizados.txt",
+          "trecho": 1,
+          "texto": "Procedimentos realizados na Clínica Odontológica Sorriso Norte",
+          "distancia": 0.7822,
+          "similaridade": 0.2178
+        }
+      ]
+    }
+  ]
+}

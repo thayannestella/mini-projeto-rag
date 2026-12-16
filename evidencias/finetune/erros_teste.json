@@ -1,0 +1,114 @@
+[
+  {
+    "texto": "Estou com a gengiva ferida. Posso clarear mesmo assim?",
+    "real": "preparo",
+    "previsto_finetune": "preparo",
+    "previsto_baseline": "procedimentos",
+    "finetune_errou": false,
+    "baseline_errou": true
+  },
+  {
+    "texto": "Quais documentos levo além da carteirinha?",
+    "real": "convenio",
+    "previsto_finetune": "fora_de_escopo",
+    "previsto_baseline": "preparo",
+    "finetune_errou": true,
+    "baseline_errou": true
+  },
+  {
+    "texto": "A clínica coloca aparelho ortodôntico fixo?",
+    "real": "procedimentos",
+    "previsto_finetune": "procedimentos",
+    "previsto_baseline": "convenio",
+    "finetune_errou": false,
+    "baseline_errou": true
+  },
+  {
+    "texto": "Qual é a taxa se eu cancelar no mesmo dia?",
+    "real": "cancelamento",
+    "previsto_finetune": "valores",
+    "previsto_baseline": "procedimentos",
+    "finetune_errou": true,
+    "baseline_errou": true
+  },
+  {
+    "texto": "Já remarquei duas vezes. A terceira pode ser só uma troca de horário?",
+    "real": "cancelamento",
+    "previsto_finetune": "cancelamento",
+    "previsto_baseline": "valores",
+    "finetune_errou": false,
+    "baseline_errou": true
+  },
+  {
+    "texto": "Vocês vendem ração para cachorro?",
+    "real": "fora_de_escopo",
+    "previsto_finetune": "fora_de_escopo",
+    "previsto_baseline": "procedimentos",
+    "finetune_errou": false,
+    "baseline_errou": true
+  },
+  {
+    "texto": "Quais procedimentos a clínica realiza?",
+    "real": "procedimentos",
+    "previsto_finetune": "procedimentos",
+    "previsto_baseline": "convenio",
+    "finetune_errou": false,
+    "baseline_errou": true
+  },
+  {
+    "texto": "Quero uma receita de bolo de cenoura",
+    "real": "fora_de_escopo",
+    "previsto_finetune": "fora_de_escopo",
+    "previsto_baseline": "agendamento",
+    "finetune_errou": false,
+    "baseline_errou": true
+  },
+  {
+    "texto": "O que eu faço depois de extrair um dente?",
+    "real": "preparo",
+    "previsto_finetune": "preparo",
+    "previsto_baseline": "agendamento",
+    "finetune_errou": false,
+    "baseline_errou": true
+  },
+  {
+    "texto": "Vocês atendem no sábado? Quero reservar um horário",
+    "real": "agendamento",
+    "previsto_finetune": "agendamento",
+    "previsto_baseline": "procedimentos",
+    "finetune_errou": false,
+    "baseline_errou": true
+  },
+  {
+    "texto": "Tem atendimento de urgência hoje até o fim da tarde?",
+    "real": "agendamento",
+    "previsto_finetune": "procedimentos",
+    "previsto_baseline": "agendamento",
+    "finetune_errou": true,
+    "baseline_errou": false
+  },
+  {
+    "texto": "Dá para misturar convênio e desconto particular no mesmo procedimento?",
+    "real": "convenio",
+    "previsto_finetune": "convenio",
+    "previsto_baseline": "procedimentos",
+    "finetune_errou": false,
+    "baseline_errou": true
+  },
+  {
+    "texto": "Vocês fazem entrega de pizza?",
+    "real": "fora_de_escopo",
+    "previsto_finetune": "fora_de_escopo",
+    "previsto_baseline": "procedimentos",
+    "finetune_errou": false,
+    "baseline_errou": true
+  },
+  {
+    "texto": "A radiografia periapical é cobrada à parte?",
+    "real": "valores",
+    "previsto_finetune": "procedimentos",
+    "previsto_baseline": "cancelamento",
+    "finetune_errou": true,
+    "baseline_errou": true
+  }
+]

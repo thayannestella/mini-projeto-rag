@@ -1,0 +1,24 @@
+texto,intencao
+Estou com a gengiva ferida. Posso clarear mesmo assim?,preparo
+Quais documentos levo além da carteirinha?,convenio
+A clínica coloca aparelho ortodôntico fixo?,procedimentos
+Qual o valor da profilaxia adulta?,valores
+Qual o preço do canal de dente anterior?,valores
+Depois do canal já posso morder do lado tratado?,preparo
+Qual é a taxa se eu cancelar no mesmo dia?,cancelamento
+Já remarquei duas vezes. A terceira pode ser só uma troca de horário?,cancelamento
+Vocês vendem ração para cachorro?,fora_de_escopo
+Quais procedimentos a clínica realiza?,procedimentos
+Qual é a capital da França?,fora_de_escopo
+Quero uma receita de bolo de cenoura,fora_de_escopo
+O que eu faço depois de extrair um dente?,preparo
+O SulAmérica pede documento com foto?,convenio
+Vocês atendem no sábado? Quero reservar um horário,agendamento
+Não compareci e não avisei a recepção. O que acontece?,cancelamento
+Quanto custa cada sessão de raspagem?,valores
+Tem atendimento de urgência hoje até o fim da tarde?,agendamento
+Qual telefone eu uso para marcar atendimento?,agendamento
+Dá para misturar convênio e desconto particular no mesmo procedimento?,convenio
+Vocês fazem entrega de pizza?,fora_de_escopo
+A radiografia periapical é cobrada à parte?,valores
+A unidade encaminha paciente para ortodontia?,procedimentos

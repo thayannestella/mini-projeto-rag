@@ -1,0 +1,18 @@
+texto,intencao
+Posso agendar extração simples para terça-feira?,agendamento
+Vocês fazem raspagem periodontal?,procedimentos
+Criança na primeira consulta precisa levar caderneta de vacinação?,preparo
+Os oitenta reais da avaliação são abatidos se eu começar o tratamento?,valores
+Porto Seguro Saúde serve para dentista com vocês?,convenio
+Vocês parcelam no cartão de crédito?,valores
+Se eu avisar com vinte e quatro horas pago os quarenta reais?,cancelamento
+Vocês fazem implante dentário?,procedimentos
+Paguei o sinal e cancelei com dois dias de antecedência. Recebo o valor de volta?,cancelamento
+Quero consulta com cardiologista,fora_de_escopo
+Tem vaga de emprego para programador?,fora_de_escopo
+Tem horário na sexta de manhã para uma limpeza?,agendamento
+Preciso ficar em jejum para a avaliação inicial?,preparo
+Preciso levar a carteirinha do plano?,convenio
+Quero marcar uma avaliação para esta semana,agendamento
+Gestante pode fazer clareamento de consultório?,preparo
+A Unimed é aceita nessa unidade?,convenio

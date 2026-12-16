@@ -1,0 +1,37 @@
+[
+  {
+    "id": "p1",
+    "pergunta": "Qual o horário de atendimento aos sábados?",
+    "espera_encontrar": true
+  },
+  {
+    "id": "p2",
+    "pergunta": "A clínica aceita Bradesco Dental para tratamento de canal?",
+    "espera_encontrar": true
+  },
+  {
+    "id": "p3",
+    "pergunta": "Preciso ficar em jejum para a avaliação inicial?",
+    "espera_encontrar": true
+  },
+  {
+    "id": "p4",
+    "pergunta": "O que acontece se eu desmarcar a consulta no mesmo dia?",
+    "espera_encontrar": true
+  },
+  {
+    "id": "p5",
+    "pergunta": "Quanto custa a profilaxia adulta no atendimento particular?",
+    "espera_encontrar": true
+  },
+  {
+    "id": "p6",
+    "pergunta": "A clínica realiza implante dentário?",
+    "espera_encontrar": true
+  },
+  {
+    "id": "p7",
+    "pergunta": "Qual é o cardápio de sobremesas do restaurante ao lado da clínica?",
+    "espera_encontrar": false
+  }
+]
